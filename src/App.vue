@@ -8,6 +8,7 @@ import Links from "./components/Links.vue";
 import Footer from "./components/Footer.vue";
 import { onMounted } from "vue";
 import Player from "./components/Player.vue";
+import AppleMusicPlayer from "./components/AppleMusicPlayer.vue";
 //@ts-ignore
 import Cursor from "./thirdparty/cursor.js";
 onMounted(() => {
@@ -22,7 +23,11 @@ onMounted(() => {
     {{ config.title }}
   </title>
   <ThemeSwitcher />
-  <Player />
+  <AppleMusicPlayer
+    v-if="config.appleMusicPlaylist"
+    v-bind="config.appleMusicPlaylist"
+  />
+  <Player v-else />
   <div class="cards-container">
     <PersonalCard />
     <ClockWeather />

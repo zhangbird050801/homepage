@@ -913,31 +913,9 @@ window.addEventListener("resize", updateMarqueeStatus);
   ></audio>
 </template>
 
+<style scoped src="./player-button.css"></style>
+
 <style scoped>
-.player-button {
-  position: fixed;
-  top: 20px;
-  right: 140px;
-  width: 40px;
-  height: 40px;
-  box-sizing: border-box;
-  border-radius: 50%;
-  background-color: var(--background-color);
-  box-shadow: var(--card-shadow);
-  color: var(--font-color);
-  display: flex;
-  align-items: center;
-  justify-content: center;
-  cursor: pointer;
-  z-index: 10;
-  transition: background-color 0.3s;
-  border: none;
-}
-
-.player-button:hover {
-  background-color: var(--background-color-hover);
-}
-
 /* 进度圆环 */
 .progress-ring {
   position: absolute;
@@ -1241,10 +1219,6 @@ window.addEventListener("resize", updateMarqueeStatus);
 }
 
 @media screen and (max-width: 500px) {
-  .player-button {
-    width: 30px;
-    height: 30px;
-  }
   .progress-ring {
     width: 32px;
     height: 32px;
@@ -1271,14 +1245,6 @@ window.addEventListener("resize", updateMarqueeStatus);
   }
 }
 @media screen and (max-height: 440px) {
-  .player-button {
-    top: 20px;
-    right: 140px;
-  }
-  .player-button {
-    width: 30px;
-    height: 30px;
-  }
   .progress-ring {
     width: 32px;
     height: 32px;

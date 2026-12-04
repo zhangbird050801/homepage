@@ -1,0 +1,30 @@
+.player-button {
+  position: fixed;
+  top: 20px;
+  right: 140px;
+  width: 40px;
+  height: 40px;
+  box-sizing: border-box;
+  border-radius: 50%;
+  background-color: var(--background-color);
+  box-shadow: var(--card-shadow);
+  color: var(--font-color);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  cursor: pointer;
+  z-index: 10;
+  transition: background-color 0.3s;
+  border: none;
+}
+
+.player-button:hover {
+  background-color: var(--background-color-hover);
+}
+
+@media screen and (max-width: 500px), screen and (max-height: 440px) {
+  .player-button {
+    width: 30px;
+    height: 30px;
+  }
+}

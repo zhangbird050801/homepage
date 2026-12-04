@@ -51,6 +51,10 @@ export const config: Config = {
   lightBackgrounds: ["/wallpaper.webp"],
   darkBackgrounds: ["/wallpaper.webp"],
   playlistIdWyy: "7761179667",
+  appleMusicPlaylist: {
+    name: "Jay Chou",
+    url: "https://music.apple.com/cn/playlist/jay-chou/pl.u-V9D7v0Nu3mNoPjb",
+  },
   tachies: [],
 };
 export interface Link {
@@ -71,5 +75,9 @@ export interface Config {
   lightBackgrounds: string[];
   darkBackgrounds: string[];
   playlistIdWyy: string;
+  appleMusicPlaylist?: {
+    name: string;
+    url: string;
+  };
   tachies: string[];
 }
