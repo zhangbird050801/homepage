@@ -29,7 +29,7 @@ onMounted(() => {
       自豪的使用
       <a href="https://github.com/vuejs/core" target="_blank">Vue.js</a> &&
       <a href="https://github.com/vitejs/vite" target="_blank">Vite</a> ->
-      <a href="https://github.com/lyxofficial/ariahomepage" target="_blank"
+      <a href="https://github.com/zhangbird050801/homepage" target="_blank"
         >主页项目仓库</a
       >
     </span>

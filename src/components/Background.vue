@@ -111,7 +111,7 @@ defineExpose({
       :style="{ backgroundImage: `url(${bgB})`, opacity: fadeOpacityB }"
     ></div>
     <div class="bg-overlay"></div>
-    <img class="tachie" :src="tachieId"></img>
+    <img v-if="tachieId" class="tachie" :src="tachieId"></img>
   </div>
 </template>
 
@@ -152,7 +152,7 @@ defineExpose({
   background-color: rgba(0, 0, 0, 0.3);
 }
 [theme="light"] .bg-overlay {
-  background: rgba(255, 255, 255, 0.4);
+  background: rgba(255, 255, 255, 0.5);
 }
 .tachie { 
   position: fixed;

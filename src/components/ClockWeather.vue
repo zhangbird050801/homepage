@@ -16,6 +16,7 @@ const weatherNow = ref<Weather | Unloaded>(Unloaded.Loading);
 const time = ref<string>("07:21");
 const date = ref<string>("1919-08-10");
 const loading = ref(false);
+const weatherEnabled = Boolean(config.HF_Host && config.HF_Key);
 
 // 展示用：去掉行政区划后缀，免得“重庆市 两江新区”叠在一起
 function removeSuffix(name?: string): string {
@@ -199,6 +200,11 @@ function updateTimeDate() {
 }
 
 async function refreshWeather() {
+  if (!weatherEnabled) {
+    city.value = Unloaded.Error;
+    weatherNow.value = Unloaded.Error;
+    return;
+  }
   if (loading.value) return;
   loading.value = true;
 
@@ -382,7 +388,7 @@ onUnmounted(() => {
             <div v-else-if="city === Unloaded.Loading" class="city">
               获取中...
             </div>
-            <div v-else class="city">获取失败</div>
+            <div v-else class="city">{{ weatherEnabled ? "获取失败" : "天气未配置" }}</div>
 
             <div
               v-if="
@@ -399,7 +405,7 @@ onUnmounted(() => {
             class="refresh-btn"
             :class="{ 'refresh-btn-visible': weatherNow === Unloaded.Error }"
             @click="refreshWeather"
-            :disabled="loading"
+            :disabled="loading || !weatherEnabled"
             :title="loading ? '刷新中...' : '刷新天气'"
           >
             <Icon icon="mdi:refresh" width="20" height="20" />
