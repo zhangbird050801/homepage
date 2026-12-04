@@ -32,10 +32,9 @@ import { config } from "../config";
 <style scoped>
 .link-container {
   width: 475px;
-  display: flex;
-  align-items: center;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
   gap: 15px;
-  flex-wrap: wrap;
 }
 @media screen and (max-width: 500px) {
   .link-container {
@@ -49,15 +48,16 @@ import { config } from "../config";
   align-items: center;
   justify-content: center;
   transition: 0.3s;
-  flex: 1;
   height: 50px;
+  padding-inline: 8px;
+  gap: 8px;
 }
 .link-item:hover {
   background-color: var(--background-color-hover);
 }
 .link-name {
-  font-size: 24px;
-  margin-left: 10px;
+  font-size: 20px;
+  white-space: nowrap;
 }
 @media screen and (max-width: 500px) {
   .link-name {
