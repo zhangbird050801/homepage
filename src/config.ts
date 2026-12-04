@@ -1,7 +1,7 @@
 export const config: Config = {
-  title: "Birdyの主页",
+  title: "Birdy の 主页",
   author: "Birdy",
-  avatar: "/avatar.png",
+  avatar: "/birdy-icon.jpg",
   description: "一名什么都不会的蒟蒻",
   links: [
     {
@@ -18,6 +18,11 @@ export const config: Config = {
       name: "Github",
       url: "https://github.com/zhangbird050801",
       icon: "mdi:github",
+    },
+    {
+      name: "GitStars",
+      url: "https://gitstars.zhangbird.site/",
+      icon: "mdi:star-outline",
     },
   ],
   backDescription: "你好呀，欢迎来到我的小窝！",
