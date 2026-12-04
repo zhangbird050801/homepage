@@ -40,8 +40,6 @@ export const config: Config = {
   ],
   lightBackgrounds: ["/wallpaper.webp"],
   darkBackgrounds: ["/wallpaper.webp"],
-  HF_Host: import.meta.env.VITE_HF_HOST || "",
-  HF_Key: import.meta.env.VITE_HF_KEY || "",
   playlistIdWyy: "7761179667",
   tachies: [],
 };
@@ -62,8 +60,6 @@ export interface Config {
   socials: Link[];
   lightBackgrounds: string[];
   darkBackgrounds: string[];
-  HF_Host: string;
-  HF_Key: string;
   playlistIdWyy: string;
   tachies: string[];
 }
