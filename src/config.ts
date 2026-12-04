@@ -24,6 +24,16 @@ export const config: Config = {
       url: "https://gitstars.zhangbird.site/",
       icon: "mdi:star-outline",
     },
+    {
+      name: "Mail",
+      url: "https://mail.birdyweb.top/",
+      icon: "mdi:email-outline",
+    },
+    {
+      name: "AstrBot",
+      url: "https://astrbot.zhangbird.site/",
+      icon: "mdi:robot-outline",
+    },
   ],
   backDescription: "你好呀，欢迎来到我的小窝！",
   socials: [
