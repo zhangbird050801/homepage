@@ -9,6 +9,7 @@ import Footer from "./components/Footer.vue";
 import { onMounted } from "vue";
 import Player from "./components/Player.vue";
 import AppleMusicPlayer from "./components/AppleMusicPlayer.vue";
+import Naiwa from "./components/Naiwa.vue";
 //@ts-ignore
 import Cursor from "./thirdparty/cursor.js";
 onMounted(() => {
@@ -35,6 +36,7 @@ onMounted(() => {
     <Hitokoto />
   </div>
   <Footer />
+  <Naiwa />
 </template>
 
 <style scoped>

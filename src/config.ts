@@ -2,7 +2,7 @@ export const config: Config = {
   title: "Birdy の 主页",
   author: "Birdy",
   avatar: "/birdy-icon.jpg",
-  description: "一名什么都不会的蒟蒻",
+  description: "I am Birdy.",
   links: [
     {
       name: "Blog",

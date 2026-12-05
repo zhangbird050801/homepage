@@ -1,0 +1,6 @@
+Naiwa transparent standing frame, derived laugh animation, and audio:
+https://github.com/tzshuai07/naiwa
+
+The repository's license is preserved in LICENSE.txt. The animation was
+compressed from the original frame sequence for the web. Rights to the
+underlying character and original media must also be respected.
