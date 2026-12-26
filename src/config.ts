@@ -54,6 +54,11 @@ export const config: Config = {
       url: "https://vault.zhangbird.site/",
       icon: "mdi:shield-key-outline",
     },
+    {
+      name: "n8n",
+      url: "https://n8n.zhangbird.site/",
+      icon: "simple-icons:n8n",
+    },
   ],
   backDescription: "你好呀，欢迎来到我的小窝！",
   socials: [
