@@ -16,8 +16,8 @@ import { config } from "../config";
       <Icon
         v-if="link.icon"
         :icon="link.icon"
-        width="36"
-        height="36"
+        width="32"
+        height="32"
         class="link-icon"
       />
       <span
@@ -31,10 +31,16 @@ import { config } from "../config";
 </template>
 <style scoped>
 .link-container {
-  width: 475px;
+  width: 760px;
   display: grid;
-  grid-template-columns: repeat(3, minmax(0, 1fr));
+  grid-template-columns: repeat(5, minmax(0, 1fr));
   gap: 15px;
+}
+@media screen and (max-width: 800px) {
+  .link-container {
+    width: 475px;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+  }
 }
 @media screen and (max-width: 500px) {
   .link-container {
@@ -50,13 +56,13 @@ import { config } from "../config";
   transition: 0.3s;
   height: 50px;
   padding-inline: 8px;
-  gap: 8px;
+  gap: 7px;
 }
 .link-item:hover {
   background-color: var(--background-color-hover);
 }
 .link-name {
-  font-size: 20px;
+  font-size: 18px;
   white-space: nowrap;
 }
 @media screen and (max-width: 500px) {

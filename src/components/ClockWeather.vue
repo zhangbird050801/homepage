@@ -267,7 +267,7 @@ onUnmounted(() => {
 
 <style scoped>
 .flip-container {
-  width: 180px;
+  width: 280px;
   height: 150px;
   /* perspective: 1000px; */
   position: relative;
@@ -343,7 +343,7 @@ onUnmounted(() => {
 .city {
   /* “重庆 两江新区”这种省+区全名要 101px 左右，90px 会被截成“重庆 两江…”，
      卡片内宽 150px 减去图标和边距后正好放得下 104px */
-  max-width: 104px;
+  max-width: 180px;
   white-space: nowrap;
   overflow: hidden;
   text-overflow: ellipsis;
@@ -399,6 +399,15 @@ onUnmounted(() => {
   position: absolute;
   left: 0;
   top: 0;
+}
+@media screen and (max-width: 800px) {
+  .flip-container {
+    width: 180px;
+  }
+  .temperature,
+  .city {
+    max-width: 104px;
+  }
 }
 @media screen and (max-width: 500px) {
   .flip-container {

@@ -47,7 +47,12 @@ onMounted(() => {
   flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  max-width: 475px;
+  max-width: 760px;
   padding: 20px 0;
+}
+@media screen and (max-width: 800px) {
+  .cards-container {
+    max-width: 475px;
+  }
 }
 </style>

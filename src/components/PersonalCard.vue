@@ -131,11 +131,17 @@ onUnmounted(() => {
 
 <style scoped>
 .personal-content {
-  width: 250px;
+  width: 435px;
   height: 120px;
   transition: 1s transform, 0.3s color, 0.3s background-color;
   transform-style: preserve-3d;
   position: relative;
+}
+
+@media screen and (max-width: 800px) {
+  .personal-content {
+    width: 250px;
+  }
 }
 
 @media screen and (max-width: 500px) {

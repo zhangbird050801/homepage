@@ -52,13 +52,19 @@ fetchHitokoto();
 
 <style scoped>
 .hitokoto {
-  width: 475px;
+  width: 760px;
   box-sizing: border-box;
   padding: 8px 20px;
   transition: color 0.3s, background-color 0.3s;
   display: flex;
   flex-direction: column;
   align-items: center;
+}
+
+@media screen and (max-width: 800px) {
+  .hitokoto {
+    width: 475px;
+  }
 }
 
 @media screen and (max-width: 500px) {
