@@ -34,6 +34,26 @@ export const config: Config = {
       url: "https://astrbot.zhangbird.site/",
       icon: "mdi:robot-outline",
     },
+    {
+      name: "AI Chat",
+      url: "https://chat.zhangbird.site/",
+      icon: "mdi:chat-processing-outline",
+    },
+    {
+      name: "Uptime",
+      url: "https://uptime.zhangbird.site/",
+      icon: "mdi:heart-pulse",
+    },
+    {
+      name: "Wallos",
+      url: "https://wallos.zhangbird.site/",
+      icon: "mdi:calendar-clock-outline",
+    },
+    {
+      name: "Vault",
+      url: "https://vault.zhangbird.site/",
+      icon: "mdi:shield-key-outline",
+    },
   ],
   backDescription: "你好呀，欢迎来到我的小窝！",
   socials: [
