@@ -59,6 +59,11 @@ export const config: Config = {
       url: "https://n8n.zhangbird.site/",
       icon: "simple-icons:n8n",
     },
+    {
+      name: "SubBoost",
+      url: "https://subboost.zhangbird.site/",
+      icon: "mdi:rocket-launch-outline",
+    },
   ],
   backDescription: "你好呀，欢迎来到我的小窝！",
   socials: [
